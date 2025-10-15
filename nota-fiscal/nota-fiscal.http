@@ -1,0 +1,6 @@
+@nota_fiscal_HostAddress = http://localhost:5181
+
+GET {{nota_fiscal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

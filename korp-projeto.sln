@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "nota-fiscal", "nota-fiscal\nota-fiscal.csproj", "{40CD6747-AD42-49DA-B017-431D403DD3CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "inventario", "inventario\inventario.csproj", "{769680CF-224B-409A-B394-E5CE8DBFDFEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{40CD6747-AD42-49DA-B017-431D403DD3CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40CD6747-AD42-49DA-B017-431D403DD3CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40CD6747-AD42-49DA-B017-431D403DD3CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40CD6747-AD42-49DA-B017-431D403DD3CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{769680CF-224B-409A-B394-E5CE8DBFDFEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{769680CF-224B-409A-B394-E5CE8DBFDFEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{769680CF-224B-409A-B394-E5CE8DBFDFEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{769680CF-224B-409A-B394-E5CE8DBFDFEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {38516E6D-8F06-4059-952B-A5175A4C9D76}
+	EndGlobalSection
+EndGlobal

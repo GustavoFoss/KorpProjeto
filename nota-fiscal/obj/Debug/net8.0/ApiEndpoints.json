@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "korp_projeto.servico_inventario.Controller.InvoicesController",
+    "Method": "GetAll",
+    "RelativePath": "Invoices",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "korp_projeto.servico_inventario.Controller.InvoicesController",
+    "Method": "Create",
+    "RelativePath": "Invoices",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "invoice",
+        "Type": "korp_projeto.servico_inventario.Models.Invoice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "korp_projeto.servico_inventario.Controller.InvoicesController",
+    "Method": "PrintInvoice",
+    "RelativePath": "Invoices/{id}/print",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

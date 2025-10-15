@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Novo Perfil",
+    "Projects": [
+      {
+        "Path": "nota-fiscal\\nota-fiscal.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "inventario\\inventario.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

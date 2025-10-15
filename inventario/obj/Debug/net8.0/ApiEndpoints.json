@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "korp_projeto.servico_inventario.Controller.ProdutoController",
+    "Method": "GetAll",
+    "RelativePath": "Produto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "korp_projeto.servico_inventario.Controller.ProdutoController",
+    "Method": "Create",
+    "RelativePath": "Produto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "product",
+        "Type": "korp_projeto.servico_inventario.Models.Produto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "korp_projeto.servico_inventario.Controller.ProdutoController",
+    "Method": "Compensate",
+    "RelativePath": "Produto/compensate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "product",
+        "Type": "korp_projeto.servico_inventario.Models.Produto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "korp_projeto.servico_inventario.Controller.ProdutoController",
+    "Method": "Decrement",
+    "RelativePath": "Produto/decrement",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "product",
+        "Type": "korp_projeto.servico_inventario.Models.Produto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
